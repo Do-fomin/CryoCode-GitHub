@@ -1,0 +1,12 @@
+{
+  "name": "deal-permissions-app",
+  "version": "1.0.0",
+  "description": "Приложение для анализа прав доступа к сделкам в Bitrix24 CRM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
