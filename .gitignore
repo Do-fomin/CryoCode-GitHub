@@ -1,61 +1,34 @@
 ```
-# Dependencies
-node_modules/
+# Compressed archives
+*.tar.gz
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Logs
+# Logs and temporary files
 *.log
+*.tmp
+*.swp
 
-# Editor/IDE
+# Editors and IDEs
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# Build artifacts
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
 dist/
 build/
 target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
+.gradle/
 .mypy_cache/
 .pytest_cache/
-.hypothesis/
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-jspm_packages/
-*.tsbuildinfo
-.nyc_output
 coverage/
-.nyc_output/
-istanbul/
+htmlcov/
+*.coverage
 ```
